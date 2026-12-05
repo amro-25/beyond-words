@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "note": "Starter vocabulary from the project brief. Ids are shared by every module. BM text must be checked by a native speaker.",
+  "items": [
+    { "id": "water",       "en": "I am thirsty.",          "ms": "Saya dahaga.",              "model": "assets/hi3d/water.glb",       "image": "assets/2d/water.png" },
+    { "id": "food",        "en": "I am hungry.",           "ms": "Saya lapar.",               "model": "assets/hi3d/food.glb",        "image": "assets/2d/food.png" },
+    { "id": "pain",        "en": "I am experiencing pain.", "ms": "Saya berasa sakit.",        "model": "assets/hi3d/pain.glb",        "image": "assets/2d/pain.png" },
+    { "id": "help",        "en": "I need assistance.",     "ms": "Saya perlukan bantuan.",    "model": "assets/hi3d/help.glb",        "image": "assets/2d/help.png" },
+    { "id": "rest",        "en": "I want to rest.",        "ms": "Saya mahu berehat.",        "model": "assets/hi3d/rest.glb",        "image": "assets/2d/rest.png" },
+    { "id": "comfortable", "en": "I feel comfortable.",    "ms": "Saya berasa selesa.",       "model": "assets/hi3d/comfortable.glb", "image": "assets/2d/comfortable.png" }
+  ]
+}
