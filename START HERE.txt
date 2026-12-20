@@ -1,0 +1,8 @@
+BEYOND WORDS - PART 1 ONLY (Eye engine)
+
+1. VS Code -> File -> Open Folder -> C:\Users\HP\Projects\beyond-words-part1
+2. Terminal (Ctrl + `):
+      npm install
+      npm run dev
+3. Chrome: http://localhost:3000/engine-test
+   Start camera -> Calibrate (look straight 5 s) -> look left / right / up, and blink slowly (~0.7 s).

@@ -1,9 +1,27 @@
-__pycache__/
-*.pyc
-.venv/
-venv/
-node_modules/
-.DS_Store
-# session logs are ignored by default; force-add the ones you use as test evidence:
-#   git add -f logs/session-XXXX.jsonl
-logs/
+# See https://help.github.com/articles/ignoring-files/ for more about ignoring files.
+
+# dependencies
+/node_modules
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# env files
+.env*
+
+# vercel
+.vercel
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts
